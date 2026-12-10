@@ -1,6 +1,38 @@
 # Heir-Cloud
 HeirCloud is a cloud-based posthumous digital and financial asset management system that uses Heir Access Code-based Encryption (HACE) and Dynamic Access Control to securely store sensitive information and enable authorized delivery to designated heirs.
 # HeirCloud – Cloud System for Posthumous Asset Management
+## 🛠️ Tools & Technologies Used
+
+### Programming Languages
+- Python
+- HTML
+- CSS
+
+### Frameworks
+- Flask
+- Bootstrap
+
+### Database
+- MySQL
+
+### Python Libraries
+- NumPy
+- Pandas
+- Cryptography
+- PyCrypto
+- Flask-Login
+- Flask-Mail
+- Requests
+- Matplotlib (Optional)
+
+### Development Tools
+- WAMP Server
+- MySQL
+- Python IDE
+- Web Browser
+
+### Operating System
+- Windows 10 / Windows 11
 
 ### Privacy and Authorized Delivery
 
